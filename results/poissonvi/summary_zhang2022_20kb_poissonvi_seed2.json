@@ -1,0 +1,16 @@
+{
+  "name": "zhang2022_20kb_poissonvi_seed2",
+  "n_cells": 8232,
+  "n_eval_cells": 5331,
+  "k_target": 6,
+  "resolution_k": 0.4421,
+  "n_clusters_k": 6,
+  "ari_matched_k": 0.324,
+  "ari_sweep_max": 0.4111,
+  "n_bins": 10131,
+  "n_hidden": 100,
+  "n_latent": 10,
+  "epochs": 156,
+  "train_minutes": 1.2,
+  "peak_gpu_gb": 0.1
+}

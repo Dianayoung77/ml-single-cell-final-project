@@ -1,0 +1,16 @@
+{
+  "name": "zhang2022_50kb_peakvi_seed1",
+  "n_cells": 8232,
+  "n_eval_cells": 5331,
+  "k_target": 6,
+  "resolution_k": 0.5239,
+  "n_clusters_k": 6,
+  "ari_matched_k": 0.2988,
+  "ari_sweep_max": 0.4205,
+  "n_bins": 13683,
+  "n_hidden": 116,
+  "n_latent": 10,
+  "epochs": 153,
+  "train_minutes": 1.2,
+  "peak_gpu_gb": 0.15
+}

@@ -1,0 +1,4 @@
+dataset,barcodes,cliff_rank,cliff_n_frag,barcodes_ge_100,cells,cell_min_n_frag,cell_median_n_frag,cell_max_n_frag,frac_signal_median_B,frac_signal_median_Mono,frac_signal_median_T/NK
+Zhang,122233,20391,31,18198,8232,101,412,4382,0.525,0.785,0.542
+Wu R1,164027,16163,61,15304,11507,250,768,5000,,,
+Wu R2,198223,15676,74,15247,12095,250,940,4996,,,

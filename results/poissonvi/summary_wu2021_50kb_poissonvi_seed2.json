@@ -1,0 +1,18 @@
+{
+  "name": "wu2021_50kb_poissonvi_seed2",
+  "n_cells": 23602,
+  "n_eval_cells": 10081,
+  "k_target": 3,
+  "resolution_k": 0.1034,
+  "n_clusters_k": 3,
+  "ari_matched_k": 0.9812,
+  "ari_sweep_max": 0.9816,
+  "same_replicate_frac": 0.5381,
+  "same_replicate_expected": 0.5003,
+  "n_bins": 27124,
+  "n_hidden": 164,
+  "n_latent": 12,
+  "epochs": 113,
+  "train_minutes": 3.3,
+  "peak_gpu_gb": 0.32
+}

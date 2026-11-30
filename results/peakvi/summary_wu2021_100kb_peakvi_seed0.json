@@ -1,0 +1,18 @@
+{
+  "name": "wu2021_100kb_peakvi_seed0",
+  "n_cells": 23602,
+  "n_eval_cells": 10081,
+  "k_target": 3,
+  "resolution_k": 0.0567,
+  "n_clusters_k": 3,
+  "ari_matched_k": 0.9784,
+  "ari_sweep_max": 0.6388,
+  "same_replicate_frac": 0.538,
+  "same_replicate_expected": 0.5003,
+  "n_bins": 17988,
+  "n_hidden": 134,
+  "n_latent": 11,
+  "epochs": 146,
+  "train_minutes": 3.4,
+  "peak_gpu_gb": 0.21
+}
